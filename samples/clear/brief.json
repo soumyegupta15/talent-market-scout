@@ -1,0 +1,139 @@
+{
+  "summary": "We analysed 42 Data Analyst postings around Bangalore. Too little disclosed pay to quote a band (3 of 42 ads, 7%). Predicted Adzuna salaries were not counted as disclosed. About 100% of the ads are from the last 14 days; Smiths Detection is the most frequent employer. Job postings show employer demand only, not candidate supply.",
+  "insights": [
+    {
+      "finding": "Found 42 relevant Data Analyst postings around Bangalore. The employers with the most ads: Smiths Detection (2), Target (2), Eurofins GSC IT DC (2).",
+      "confidence": "Medium",
+      "supporting_posting_count": 42,
+      "supporting_posting_ids": [
+        "6000805227",
+        "5983734064",
+        "5987239980",
+        "6002220974",
+        "6001461608",
+        "5982300432",
+        "5995666089",
+        "5989783492",
+        "6000804540",
+        "5996767200",
+        "5988869393",
+        "5987233012",
+        "5994548741",
+        "5997996462",
+        "5996252513",
+        "5987462482",
+        "5983333533",
+        "5990723811",
+        "5991319463",
+        "6000814523",
+        "5986177203",
+        "6001429083",
+        "5987835937",
+        "5989786317",
+        "5986479610",
+        "5993596793",
+        "6000805333",
+        "5994272064",
+        "5996267978",
+        "5999171090",
+        "5988869388",
+        "5996255177",
+        "5988271203",
+        "5993508417",
+        "5989807319",
+        "5989225267",
+        "5989815714",
+        "5998119869",
+        "5996926719",
+        "5985833675",
+        "5983333916",
+        "5993356835"
+      ]
+    },
+    {
+      "finding": "Too little disclosed pay to quote a band (3 of 42 ads, 7%). Predicted Adzuna salaries were not counted as disclosed.",
+      "confidence": "Low",
+      "supporting_posting_count": 3,
+      "supporting_posting_ids": [
+        "5987233012",
+        "5997996462",
+        "5993596793"
+      ]
+    },
+    {
+      "finding": "Skills named in the snippets, counted once per ad: SQL (4), analytics (4), Data Analytics (3), reporting (3), AI (2). Counts are lower bounds because the description is truncated.",
+      "confidence": "Medium",
+      "supporting_posting_count": 42,
+      "supporting_posting_ids": [
+        "6000805227",
+        "5983734064",
+        "5987239980",
+        "6002220974",
+        "6001461608",
+        "5982300432",
+        "5995666089",
+        "5989783492",
+        "6000804540",
+        "5996767200",
+        "5988869393",
+        "5987233012",
+        "5994548741",
+        "5997996462",
+        "5996252513",
+        "5987462482",
+        "5983333533",
+        "5990723811",
+        "5991319463",
+        "6000814523",
+        "5986177203",
+        "6001429083",
+        "5987835937",
+        "5989786317",
+        "5986479610",
+        "5993596793",
+        "6000805333",
+        "5994272064",
+        "5996267978",
+        "5999171090",
+        "5988869388",
+        "5996255177",
+        "5988271203",
+        "5993508417",
+        "5989807319",
+        "5989225267",
+        "5989815714",
+        "5998119869",
+        "5996926719",
+        "5985833675",
+        "5983333916",
+        "5993356835"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": null,
+    "top_skills": [
+      "SQL",
+      "analytics",
+      "Data Analytics",
+      "reporting",
+      "AI"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Posting volume is moderate, without a single employer dominating. Job postings show employer demand only, not candidate supply."
+  },
+  "run_notes": {
+    "questions_and_answers": [
+      "No clarification questions. The request was specific enough to search."
+    ],
+    "postings_analysed": 42,
+    "broadening_steps": [],
+    "assumptions": [],
+    "failures": []
+  },
+  "data_limits": "Adzuna descriptions are short truncated snippets, so skill counts are lower bounds: a skill can be missing from the snippet and still be on the full ad. salary_is_predicted = 1 means Adzuna estimated the pay; those ads are excluded from disclosed-pay statistics. Job postings show employer demand only, not how many candidates are available, so the hiring outlook is a heuristic.",
+  "attribution": "Job postings and salary fields sourced from the Adzuna API (https://www.adzuna.co.uk/). Acknowledge Adzuna when you share this brief."
+}

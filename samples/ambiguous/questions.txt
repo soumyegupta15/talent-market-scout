@@ -1,0 +1,8 @@
+Request: Engineer, Texas
+
+Q1: What specific type of engineer are you looking for (e.g., Software, Mechanical, Civil)?
+Q2: Which city or region in Texas would you like to focus on?
+Answer: Software Engineer in Austin
+
+Assumptions:
+- none
